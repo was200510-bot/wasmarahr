@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Signature </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Digital Signature Pro</h1>
+
+    <div class="card">
+        <h3>Key Management</h3>
+        <button onclick="generateKeys()">Generate Keys</button>
+        <button onclick="downloadKeys()">Download</button>
+        <textarea id="publicKey" placeholder="Public Key"></textarea>
+        <textarea id="privateKey" placeholder="Paste Private Key"></textarea>
+    </div>
+
+    <div class="card">
+        <h3>Sign</h3>
+        <textarea id="message" placeholder="Enter message..."></textarea>
+        <input type="file" id="fileInput">
+        <button onclick="signMessage()">Sign Text</button>
+        <button onclick="signFile()">Sign File</button>
+        <div class="output" id="signature"></div>
+    </div>
+
+    <div class="card">
+        <h3>Verify</h3>
+        <textarea id="verifyMessage" placeholder="Message"></textarea>
+        <textarea id="verifySignature" placeholder="Signature"></textarea>
+        <textarea id="verifyPublicKey" placeholder="Public Key"></textarea>
+        <input type="file" id="verifyFileInput">
+        <button onclick="verifyMessageFunc()">Verify Text</button>
+        <button onclick="verifyFile()">Verify File</button>
+        <p id="result"></p>
+    </div>
+
+    <div class="footer">
+        <p>Students: سَق إبراهيم محمد - مريم قصي مهدي - عذراء وسام عباس</p>
+        <p>Supervisor: د. حيدر طارش</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
